@@ -1,3 +1,18 @@
+# 21/02-19
+
+## Vad har jag gjort idag?
+
+Jag har gjort mitt inloggningssystem lite mer dynamiskt och börjat lite smått med en bloggsida. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har haft problem med mina sessions, bland annat att jag hade indexerat fel och att jag försökte göra jämförelser med nil. 
+
+## Vad ska jag göra nästa gång?
+
+Göra sidan som visar ens blogg. 
+
+
 # 07/02-19
 
 ## Vad har jag gjort idag?
