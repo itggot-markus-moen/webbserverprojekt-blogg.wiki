@@ -1,3 +1,18 @@
+# 28/02-19
+
+## Vad har jag gjort idag?
+
+Jag har försökt fixa sidan som visar ens blogg. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag hade problem med att skicka med lokala variabler till min slim fil och jag lyckades inte lösa det här problemet. 
+
+## Vad ska jag göra nästa gång?
+
+Göra sidan som visar ens blogg. 
+
+
 # 21/02-19
 
 ## Vad har jag gjort idag?
