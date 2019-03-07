@@ -1,3 +1,18 @@
+# 07/03-19
+
+## Vad har jag gjort idag?
+
+Jag har gjort så att man kan se sin blogg och så att man kan skapa och ta bort inlägg. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har löst många små problem så som fel variabelnamn. Jag har repeterat mycket SQL och sinatra kod och jag har lärt mig dem bättre. 
+
+## Vad ska jag göra nästa gång?
+
+Göra så mycket som jag hinner av att göra så att man kan redigera sina inlägg, se andras inlägg och lägga till bilder till sina inlägg.
+
+
 # 28/02-19
 
 ## Vad har jag gjort idag?
