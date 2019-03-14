@@ -1,3 +1,18 @@
+# 14/03-19
+
+## Vad har jag gjort idag?
+
+Jag har gjort så att man kan redigera inlägg och se andras inlägg. 
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man använder update funktionen i SQL ordentligt. 
+
+## Vad ska jag göra nästa gång?
+
+Förmodligen inget då projektet nästan är slut, men om jag skulle lägga till någon mer funktion så skulle det vara så att man kan lägga till bilder till ens inlägg och möjligtvis mer säkerhet. 
+
+
 # 07/03-19
 
 ## Vad har jag gjort idag?
