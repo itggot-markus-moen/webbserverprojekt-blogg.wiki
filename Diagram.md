@@ -1,0 +1,2 @@
+![ER Diagram](https://github.com/itggot-markus-moen/webbserverprojekt-blogg/blob/master/misc/er.JPG)
+![Sekvensdiagram](https://github.com/itggot-markus-moen/webbserverprojekt-blogg/blob/master/misc/sekvens.JPG)
